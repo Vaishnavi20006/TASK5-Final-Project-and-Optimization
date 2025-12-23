@@ -1,0 +1,39 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+}
+
+nav {
+  background: #005f73;
+  color: white;
+  padding: 15px;
+}
+
+.hero {
+  padding: 40px;
+  text-align: center;
+}
+
+#features {
+  display: flex;
+  gap: 20px;
+  padding: 20px;
+}
+
+.card {
+  padding: 20px;
+  border: 1px solid #ccc;
+  flex: 1;
+}
+
+/* Mobile Responsive */
+@media (max-width: 768px) {
+  #features {
+    flex-direction: column;
+  }
+}
